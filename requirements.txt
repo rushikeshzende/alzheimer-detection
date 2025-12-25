@@ -1,0 +1,22 @@
+# Core ML
+torch
+torchvision
+torchaudio
+
+# Data / Image
+numpy
+pillow
+opencv-python
+
+# Metrics
+scikit-learn
+
+# Visualization
+matplotlib
+
+# PDF Report Generation
+reportlab
+
+# Web App
+streamlit
+fastapi
